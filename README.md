@@ -175,7 +175,7 @@ I share what I'm learning, how I build, and what breaks along the way — from m
 ## Inside the systems lab
 
 <p align="center">
-  <img src="./assets/systems-lab.gif" alt="Animated retro isometric AI pipeline: ingest, retrieve, reason, evaluate and iterate" width="100%" />
+  <img src="./systems-lab.gif" alt="Animated retro isometric AI pipeline: ingest, retrieve, reason, evaluate and iterate" width="100%" />
 </p>
 
 ## The work, over time
